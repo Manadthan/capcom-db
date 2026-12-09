@@ -28,8 +28,8 @@
     "source": "libretro"
   },
   "ghosts-n-goblins-resurrection-switch-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1375400/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c0/Ghosts_n_Goblins_Resurrection_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "bionic-commando-nes-jap": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Hitler%20no%20Fukkatsu%20-%20Top%20Secret%20%28Japan%29.png",
@@ -96,16 +96,16 @@
     "source": "libretro"
   },
   "street-fighter-4-arcade-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/45760/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/06/Street_Fighter_IV_%28flyer%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "street-fighter-5-ps4-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/310950/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/80/Street_Fighter_V_box_artwork.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "street-fighter-6-ps5-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/94/Street_Fighter_6_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "mega-man-nes-jap": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Rockman%20%28Japan%29%20%28En%29.png",
@@ -140,8 +140,8 @@
     "source": "wikipedia"
   },
   "mega-man-11-switch-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/742300/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/90/MM11JPNPS4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "mega-man-x-snes-jap": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Rockman%20X%20%28Japan%29.png",
@@ -196,32 +196,32 @@
     "source": "libretro"
   },
   "resident-evil-5-ps3-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21690/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Resident%20Evil%205%20%28USA%29.png",
+    "source": "libretro"
   },
   "resident-evil-6-ps3-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221040/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Biohazard%206%20%28Japan%29.png",
+    "source": "libretro"
   },
   "resident-evil-7-biohazard-ps4-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418370/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/Resident_Evil_7_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "resident-evil-2-remake-ps4-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/Resident_Evil_2_Remake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "resident-evil-3-remake-ps4-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/952060/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dc/Resident_Evil_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "resident-evil-village-ps5-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1196590/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2c/Resident_Evil_Village.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "resident-evil-4-remake-ps5-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/df/Resident_Evil_4_remake_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "monster-hunter-ps2-jap": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Monster%20Hunter%20%28Japan%29.png",
@@ -248,16 +248,16 @@
     "source": "wikipedia"
   },
   "monster-hunter-world-ps4-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1b/Monster_Hunter_World_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "monster-hunter-rise-switch-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1446780/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/41/Monster_hunter_rise_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "monster-hunter-wilds-ps5-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/52/Monster_Hunter_Wilds_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "devil-may-cry-ps2-jap": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Devil%20May%20Cry%20%28Japan%29.png",
@@ -272,16 +272,16 @@
     "source": "libretro"
   },
   "devil-may-cry-4-ps3-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/329050/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bb/DMC4COVER.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "dmc-devil-may-cry-ps3-eu": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220440/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4c/DmC_Devil_May_Cry_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "devil-may-cry-5-ps4-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cb/Devil_May_Cry_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "phoenix-wright-ace-attorney-gba-jap": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Gyakuten%20Saiban%20%28Japan%29%20%28Rev%201%29.png",
@@ -312,8 +312,8 @@
     "source": "libretro"
   },
   "the-great-ace-attorney-chronicles-switch-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158850/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8e/The_Great_Ace_Attorney_Chronicles.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "darkstalkers-night-warriors-arcade-jap": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Vampire_%20The%20Night%20Warriors%20%28Japan%20940630%29.png",
@@ -348,8 +348,8 @@
     "source": "libretro"
   },
   "ultimate-marvel-vs-capcom-3-ps3-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/357190/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6d/UMvC3_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "breath-of-fire-snes-jap": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Breath%20of%20Fire%20-%20Ryuu%20no%20Senshi%20%28Japan%29%20%28Rev%201%29%20%28Switch%20Online%29.png",
@@ -376,12 +376,12 @@
     "source": "libretro"
   },
   "dead-rising-xbox360-us": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427190/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox_360/master/Named_Boxarts/Dead%20Rising%20%28USA%29.png",
+    "source": "libretro"
   },
   "lost-planet-xbox360-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6510/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/50/Lost-Planet-New.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "ghost-trick-ds-jap": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Ghost%20Trick%20%28Japan%29.png",
@@ -392,15 +392,15 @@
     "source": "wikipedia"
   },
   "dragons-dogma-ps3-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Dragon%27s%20Dogma%20%28Japan%29.png",
+    "source": "libretro"
   },
   "dragons-dogma-2-ps5-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2054970/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c7/Dragon%27s_Dogma_2_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   },
   "kunitsu-gami-xbox-pc-jap": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2510710/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/17/Kunitsu-Gami_Path_of_the_Goddess_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
   }
 }

@@ -402,5 +402,1233 @@
   "kunitsu-gami-xbox-pc-jap": {
     "url": "https://upload.wikimedia.org/wikipedia/en/1/17/Kunitsu-Gami_Path_of_the_Goddess_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source": "wikipedia"
+  },
+  "pirate-ship-higemaru-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Pirate%20Ship%20Higemaru.png",
+    "source": "libretro"
+  },
+  "exed-exes-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Exed%20Exes.png",
+    "source": "libretro"
+  },
+  "gun-smoke-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Gun.Smoke%20%28USA%20and%20Canada%2C%201986-01-20%29.png",
+    "source": "libretro"
+  },
+  "section-z-arcade-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Section%20Z%20%28set%201%29.png",
+    "source": "libretro"
+  },
+  "legendary-wings-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Legendary%20Wings%20%28US%20set%201%29.png",
+    "source": "libretro"
+  },
+  "side-arms-hyper-dyne-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Side%20Arms%20-%20Hyper%20Dyne%20%28World%2C%20861129%29.png",
+    "source": "libretro"
+  },
+  "the-speed-rumbler-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/The%20Speed%20Rumbler%20%28set%201%29.png",
+    "source": "libretro"
+  },
+  "trojan-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Trojan%20%28Romstar%29.png",
+    "source": "libretro"
+  },
+  "1943-the-battle-of-midway-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/1943_%20The%20Battle%20of%20Midway%20%28US%29.png",
+    "source": "libretro"
+  },
+  "avengers-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Avengers%20%28US%29.png",
+    "source": "libretro"
+  },
+  "bionic-commando-arcade-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Bionic%20Commando%20%28Euro%29.png",
+    "source": "libretro"
+  },
+  "black-tiger-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Black%20Tiger.png",
+    "source": "libretro"
+  },
+  "mickey-mousecapade-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Mickey%20Mousecapade%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "tiger-road-arcade-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Tiger%20Road%20%28US%29.png",
+    "source": "libretro"
+  },
+  "capcom-bowling-arcade-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Capcom%20Bowling%20%28set%201%29.png",
+    "source": "libretro"
+  },
+  "f-1-dream-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/F-1%20Dream.png",
+    "source": "libretro"
+  },
+  "forgotten-worlds-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Forgotten%20Worlds%20%28USA%2C%20B-Board%2088618B-2%2C%20Rev.%20A%29.png",
+    "source": "libretro"
+  },
+  "pro-yakyuu-satsujin-jiken-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Pro%20Yakyuu%20Satsujin%20Jiken!%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "buster-bros-arcade-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Buster%20Bros.%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "destiny-of-an-emperor-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Destiny%20of%20an%20Emperor%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "dokaben-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Dokaben%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "dynasty-wars-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Dynasty%20Wars%20%28USA%2C%20B-Board%2088622B-3%29.png",
+    "source": "libretro"
+  },
+  "led-storm-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Led%20Storm%20%28US%29.png",
+    "source": "libretro"
+  },
+  "marusa-no-onna-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Marusa%20no%20Onna%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "sweet-home-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Sweet%20Home%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "u-n-squadron-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/U.N.%20Squadron%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "willow-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Willow%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "1941-counter-attack-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/1941_%20Counter%20Attack%20%28USA%20900227%29.png",
+    "source": "libretro"
+  },
+  "adventure-quiz-2-hatena-no-daibouken-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Adventure%20Quiz%202%20-%20Hatena_%20no%20Daibouken%20%28Japan%20900228%29.png",
+    "source": "libretro"
+  },
+  "adventures-in-the-magic-kingdom-nes-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Adventures%20in%20the%20Magic%20Kingdom%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "capcom-quiz-hatena-no-daibouken-gb-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Capcom%20Quiz%20-%20Hatena%20no%20Daibouken%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "carrier-air-wing-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Carrier%20Air%20Wing%20%28USA%20901012%29.png",
+    "source": "libretro"
+  },
+  "chip-n-dale-rescue-rangers-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Chip%20%27n%20Dale%20-%20Rescue%20Rangers%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "code-name-viper-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Code%20Name%20-%20Viper%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "gargoyles-quest-gb-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Gargoyle%27s%20Quest%20%28USA%2C%20Europe%29.png",
+    "source": "libretro"
+  },
+  "little-nemo-the-dream-master-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Little%20Nemo%20-%20The%20Dream%20Master%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "magic-sword-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Magic%20Sword%20%2823.06.1990%20Japan%29.png",
+    "source": "libretro"
+  },
+  "mega-twins-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Mega%20Twins%20%28World%20900619%29.png",
+    "source": "libretro"
+  },
+  "mercs-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Mercs%20%28USA%20900302%29.png",
+    "source": "libretro"
+  },
+  "mizushima-shinji-no-daikoushien-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Mizushima%20Shinji%20no%20Daikoushien%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "nemo-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Nemo%20%28World%20901109%29.png",
+    "source": "libretro"
+  },
+  "snow-brothers-nes-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Snow%20Brothers%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-2010-the-final-fight-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Street%20Fighter%202010%20-%20The%20Final%20Fight%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "strider-ii-gg-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Strider%20II%20%28Europe%29.png",
+    "source": "libretro"
+  },
+  "super-buster-bros-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Super%20Buster%20Bros.%20%28USA%20901001%29.png",
+    "source": "libretro"
+  },
+  "yo-noid-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Yo!%20Noid%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "ataxx-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Ataxx%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "block-block-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Block%20Block%20%28World%20910910%29.png",
+    "source": "libretro"
+  },
+  "knights-of-the-round-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Knights%20of%20the%20Round%20%28USA%20911127%29.png",
+    "source": "libretro"
+  },
+  "mega-man-dr-wilys-revenge-gb-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Mega%20Man%20-%20Dr.%20Wily%27s%20Revenge%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-ii-gb-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Mega%20Man%20II%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mickeys-dangerous-chase-gb-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Mickey%27s%20Dangerous%20Chase%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "talespin-nes-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/TaleSpin%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "the-king-of-dragons-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/The%20King%20of%20Dragons%20%28USA%20910910%29.png",
+    "source": "libretro"
+  },
+  "the-little-mermaid-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Little%20Mermaid%2C%20The%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "three-wonders-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Three%20Wonders%20%28USA%20910520%29.png",
+    "source": "libretro"
+  },
+  "who-framed-roger-rabbit-gb-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Who%20Framed%20Roger%20Rabbit%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "adventure-quiz-capcom-world-2-cps-changer-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Adventure%20Quiz%20Capcom%20World%202%20%28Japan%20920611%29.png",
+    "source": "libretro"
+  },
+  "bionic-commando-game-boy-gb-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Bionic%20Commando%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "darkwing-duck-nes-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Darkwing%20Duck%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "final-fight-guy-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Final%20Fight%20Guy%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "g-i-joe-the-atlantis-factor-nes-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/G.I.%20Joe%20-%20The%20Atlantis%20Factor%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "gargoyles-quest-ii-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Gargoyle%27s%20Quest%20II%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-iii-gb-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Mega%20Man%20III%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "super-pang-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Pang%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "varth-operation-thunderstorm-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Varth_%20Operation%20Thunderstorm%20%28USA%20920612%29.png",
+    "source": "libretro"
+  },
+  "warriors-of-fate-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Warriors%20of%20Fate%20%28USA%20921031%29.png",
+    "source": "libretro"
+  },
+  "capcoms-mvp-football-snes-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Capcom%27s%20MVP%20Football%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "chip-n-dale-rescue-rangers-2-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Chip%20%27n%20Dale%20-%20Rescue%20Rangers%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "ducktales-2-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/DuckTales%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "eco-fighters-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Eco%20Fighters%20%28USA%20931203%29.png",
+    "source": "libretro"
+  },
+  "final-fight-2-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Final%20Fight%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "goof-troop-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Goof%20Troop%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-iv-gb-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Mega%20Man%20IV%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mighty-final-fight-nes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Mighty%20Final%20Fight%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "saturday-night-slam-masters-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Saturday%20Night%20Slam%20Masters%20%28USA%20930713%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-ii-special-champion-edition-megadrive-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Street%20Fighter%20II%27%20-%20Special%20Champion%20Edition%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "the-punisher-arcade-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/The%20Punisher%20%28USA%20930422%29.png",
+    "source": "libretro"
+  },
+  "alien-vs-predator-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Alien%20vs.%20Predator%20%28USA%20940520%29.png",
+    "source": "libretro"
+  },
+  "armored-warriors-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Armored%20Warriors%20%28USA%20940920%29.png",
+    "source": "libretro"
+  },
+  "bonkers-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Bonkers%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "breath-of-fire-ii-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Breath%20of%20Fire%20II%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "capcoms-soccer-shootout-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Capcom%27s%20Soccer%20Shootout%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "demons-crest-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Demon%27s%20Crest%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "dungeons-and-dragons-tower-of-doom-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Dungeons%20and%20Dragons_%20Tower%20of%20Doom%20%28USA%20940113%29.png",
+    "source": "libretro"
+  },
+  "eye-of-the-beholder-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Eye%20of%20the%20Beholder%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "mega-man-soccer-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%20Soccer%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-the-wily-wars-megadrive-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Mega%20Man%20-%20The%20Wily%20Wars%20%28USA%29%20%28Genesis%20Mini%29.png",
+    "source": "libretro"
+  },
+  "mega-man-v-gb-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Mega%20Man%20V%20%28USA%29%20%28SGB%20Enhanced%29.png",
+    "source": "libretro"
+  },
+  "x-men-children-of-the-atom-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/X-Men_%20Children%20of%20the%20Atom%20%28USA%20950105%29.png",
+    "source": "libretro"
+  },
+  "x-men-mutant-apocalypse-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/X-Men%20-%20Mutant%20Apocalypse%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "19xx-the-war-against-destiny-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/19XX_%20The%20War%20Against%20Destiny%20%28USA%20951207%29.png",
+    "source": "libretro"
+  },
+  "final-fight-3-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Final%20Fight%203%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "gakkou-no-kowai-uwasa-hanako-san-ga-kita-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Gakkou%20no%20Kowai%20Uwasa%20-%20Hanako-san%20ga%20Kita!!%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "marvel-super-heroes-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Marvel%20Super%20Heroes%20%28USA%20951024%29.png",
+    "source": "libretro"
+  },
+  "mega-man-the-power-battle-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Mega%20Man%20-%20the%20power%20battle%20%28951006%20USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-x3-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%20X3%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "night-warriors-darkstalkers-revenge-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Night%20Warriors_%20Darkstalkers%27%20Revenge%20%28USA%20950406%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-ii-movie-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Street%20Fighter%20II%20Movie%20%28Japan%29%20%28Disc%201%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-the-movie-arcade-game-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Street%20Fighter_%20The%20Movie%20%28v1.10%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-the-movie-console-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Street%20Fighter%20-%20The%20Movie%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "toy-story-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Toy%20Story%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "dungeons-and-dragons-shadow-over-mystara-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Dungeons%20and%20Dragons_%20Shadow%20over%20Mystara%20%28USA%20960209%29.png",
+    "source": "libretro"
+  },
+  "fox-hunt-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Fox%20Hunt%20%28USA%29%20%28Disc%201%29.png",
+    "source": "libretro"
+  },
+  "marvel-super-heroes-in-war-of-the-gems-snes-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Marvel%20Super%20Heroes%20in%20War%20of%20the%20Gems%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-2-the-power-fighters-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Mega%20Man%202%20-%20the%20power%20fighters%20%28960708%20USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-8-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Mega%20Man%208%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "red-earth-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Red%20Earth%20%28Euro%20961023%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-ex-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Street%20Fighter%20EX%20%28JAPAN%20961130%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-zero-2-alpha-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Street%20Fighter%20Zero%202%20Alpha%20%28Japan%20960805%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-zero-cps-changer-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Street%20Fighter%20Zero%20%28Japan%20950605%29.png",
+    "source": "libretro"
+  },
+  "super-puzzle-fighter-ii-turbo-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Super%20Puzzle%20Fighter%20II%20Turbo%20%28USA%20960620%29.png",
+    "source": "libretro"
+  },
+  "battle-circuit-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Battle%20Circuit%20%28Japan%20970319%29.png",
+    "source": "libretro"
+  },
+  "buster-bros-collection-ps1-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Buster%20Bros.%20Collection%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "capcom-sports-club-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Capcom%20Sports%20Club%20%28Japan%20970722%29.png",
+    "source": "libretro"
+  },
+  "marvel-super-heroes-vs-street-fighter-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Marvel%20Super%20Heroes%20Vs.%20Street%20Fighter%20%28USA%20970625%29.png",
+    "source": "libretro"
+  },
+  "pocket-fighter-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Pocket%20Fighter%20%28Japan%20970904%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-directors-cut-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Resident%20Evil%20-%20Director%27s%20Cut%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-collection-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Street%20Fighter%20Collection%20%28USA%29%20%28Disc%201%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-ex-plus-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Street%20Fighter%20EX%20Plus%20%28USA%20970407%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-iii-new-generation-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Street%20Fighter%20III_%20New%20Generation%20%28USA%20970204%29.png",
+    "source": "libretro"
+  },
+  "x2-no-relief-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/X2%20-%20No%20Relief%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "jojos-venture-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/JoJo%27s%20Venture%20%28USA%20981202%29.png",
+    "source": "libretro"
+  },
+  "magical-tetris-challenge-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Magical%20Tetris%20Challenge%20%28Europe%29.png",
+    "source": "libretro"
+  },
+  "plasma-sword-nightmare-of-bilstein-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Plasma%20Sword_%20Nightmare%20of%20Bilstein%20%28USA%20980316%29.png",
+    "source": "libretro"
+  },
+  "power-quest-gbc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Power%20Quest%20%28USA%29%20%28En-US%2CEn-GB%2CFr%2CDe%2CEs%2CIt%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png",
+    "source": "libretro"
+  },
+  "puzz-loop-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Puzz%20Loop%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-ex2-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Street%20Fighter%20EX2%20%28USA%20980526%29.png",
+    "source": "libretro"
+  },
+  "super-adventure-rockman-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Super%20Adventure%20Rockman%20%28Japan%29%20%28Disc%201%29%20%28Episode%201%20Tsuki%20no%20Shinden%29.png",
+    "source": "libretro"
+  },
+  "x-men-vs-street-fighter-ex-edition-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/X-Men%20vs.%20Street%20Fighter%20-%20EX%20Edition%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "final-fight-revenge-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Final%20Fight%20Revenge%20%28JUET%20990714%20V1.000%29.png",
+    "source": "libretro"
+  },
+  "giga-wing-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Giga%20Wing%20%28USA%20990222%29.png",
+    "source": "libretro"
+  },
+  "marvel-super-heroes-vs-street-fighter-ex-edition-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Marvel%20Super%20Heroes%20vs.%20Street%20Fighter%20-%20EX%20Edition%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "marvel-vs-capcom-clash-of-super-heroes-ex-edition-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Marvel%20vs.%20Capcom%20-%20Clash%20of%20Super%20Heroes%20-%20EX%20Edition%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "metal-walker-gbc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Metal%20Walker%20%28USA%29%20%28GB%20Compatible%29.png",
+    "source": "libretro"
+  },
+  "spawn-in-the-demons-hand-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Spawn%20-%20In%20the%20Demon%27s%20Hand%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-ex-2-plus-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Street%20Fighter%20EX%202%20Plus%20%28JAPAN%20990611%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-iii-double-impact-dreamcast-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Street%20Fighter%20III%20-%20Double%20Impact%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-zero-3-saturn-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Street%20Fighter%20Zero%203%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "strider-2-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Strider%202%20%28USA%20991213%29.png",
+    "source": "libretro"
+  },
+  "the-misadventures-of-tron-bonne-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Misadventures%20of%20Tron%20Bonne%2C%20The%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "trickn-snowboarder-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Trick%27n%20Snowboarder%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "1944-the-loop-master-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/1944_%20The%20Loop%20Master%20%28USA%20000620%29.png",
+    "source": "libretro"
+  },
+  "breath-of-fire-iv-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Breath%20of%20Fire%20IV%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "cannon-spike-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Cannon%20Spike%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "capcom-vs-snk-millennium-fight-2000-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Capcom%20vs.%20SNK%20-%20Millennium%20Fight%202000%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "dimahoo-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Dimahoo%20%28USA%20000121%29.png",
+    "source": "libretro"
+  },
+  "dino-crisis-2-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Dino%20Crisis%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "fushigi-deka-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Fushigi%20Deka%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "giga-wing-2-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Giga%20Wing%202.png",
+    "source": "libretro"
+  },
+  "mars-matrix-hyper-solid-shooting-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Mars%20Matrix_%20Hyper%20Solid%20Shooting%20%28USA%20000412%29.png",
+    "source": "libretro"
+  },
+  "marvel-vs-capcom-2-dreamcast-jap-2": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Marvel%20vs.%20Capcom%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-legends-2-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Mega%20Man%20Legends%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-x5-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Mega%20Man%20X5%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-xtreme-gbc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Mega%20Man%20Xtreme%20%28USA%2C%20Europe%29%20%28GB%20Compatible%29.png",
+    "source": "libretro"
+  },
+  "power-stone-2-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Power%20Stone%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "project-justice-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Project%20Justice%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-survivor-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Resident%20Evil%20-%20Survivor%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-ex3-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Street%20Fighter%20EX3%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "suzu-monogatari-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Suzu%20Monogatari%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "sydney-2000-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Sydney%202000%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "tech-romancer-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Tech%20Romancer%20%28USA%20980914%29.png",
+    "source": "libretro"
+  },
+  "tomb-raider-the-last-revelation-dreamcast-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Tomb%20Raider%20-%20The%20Last%20Revelation%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "ultimate-fighting-championship-dreamcast-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Ultimate%20Fighting%20Championship%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "bounty-hunter-sara-holy-mountain-no-teiou-dreamcast-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Bounty%20Hunter%20Sara%20-%20Holy%20Mountain%20no%20Teiou%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "capcom-vs-snk-millennium-fight-2000-pro-dreamcast-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Capcom%20vs.%20SNK%20-%20Millennium%20Fight%202000%20Pro%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "everblue-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Everblue%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "final-fight-one-gba-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Final%20Fight%20One%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "heavy-metal-geomatrix-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Heavy%20Metal%20-%20Geomatrix%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "maximo-ghosts-to-glory-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Maximo%20-%20Ghosts%20to%20Glory%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-battle-network-2-gba-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Mega%20Man%20Battle%20Network%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-x6-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Mega%20Man%20X6%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-xtreme-2-gbc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Mega%20Man%20Xtreme%202%20%28USA%2C%20Europe%29.png",
+    "source": "libretro"
+  },
+  "mobile-suit-gundam-federation-vs-zeon-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Mobile%20Suit%20Gundam%20-%20Federation%20vs.%20Zeon%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "one-piece-mansion-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/One%20Piece%20Mansion%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "progear-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Progear%20%28USA%20010117%29.png",
+    "source": "libretro"
+  },
+  "puzz-loop-2-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Puzz%20Loop%202%20%28Japan%20010205%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-code-veronica-x-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Resident%20Evil%20-%20Code%20-%20Veronica%20X%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-gaiden-gbc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Resident%20Evil%20Gaiden%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-survivor-2-code-veronica-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Resident%20Evil%20-%20Survivor%202%20-%20Code%20-%20Veronica%20%28Europe%29.png",
+    "source": "libretro"
+  },
+  "super-puzzle-fighter-ii-x-for-matching-service-dreamcast-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Super%20Puzzle%20Fighter%20II%20X%20for%20Matching%20Service%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "super-street-fighter-ii-turbo-revival-gba-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Super%20Street%20Fighter%20II%20Turbo%20-%20Revival%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "toki-tori-gbc-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Toki%20Tori%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%29.png",
+    "source": "libretro"
+  },
+  "trouballs-gbc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Trouballs%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "auto-modellista-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Auto%20Modellista%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "breath-of-fire-dragon-quarter-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Breath%20of%20Fire%20-%20Dragon%20Quarter%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "capcom-vs-snk-2-eo-gc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Capcom%20vs.%20SNK%202%20EO%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "capcom-vs-snk-pro-ps1-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Capcom%20vs.%20SNK%20Pro%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "clock-tower-3-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Clock%20Tower%203%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "critical-bullet-7th-target-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Critical%20Bullet%20-%207th%20Target%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "dino-stalker-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Dino%20Stalker%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "disneys-magical-mirror-starring-mickey-mouse-gc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Disney%27s%20Magical%20Mirror%20Starring%20Mickey%20Mouse%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "everblue-2-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Everblue%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "genma-onimusha-xbox-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Genma%20Onimusha%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "onimusha-2-samurais-destiny-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Onimusha%202%20-%20Samurai%27s%20Destiny%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "shantae-gbc-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Shantae%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "steel-battalion-xbox-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Steel%20Battalion%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "bombastic-ps2-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bombastic%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "chaos-legion-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Chaos%20Legion%20%28USA%29%20%28En%2CJa%2CFr%2CEs%29.png",
+    "source": "libretro"
+  },
+  "dino-crisis-3-xbox-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Dino%20Crisis%203%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "glass-rose-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Glass%20Rose%20%28Europe%29.png",
+    "source": "libretro"
+  },
+  "gotcha-force-gc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Gotcha%20Force%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "gregory-horror-show-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Gregory%20Horror%20Show%20%28Europe%29%20%28En%2CFr%2CDe%29.png",
+    "source": "libretro"
+  },
+  "group-s-challenge-xbox-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Group%20S%20Challenge%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "hyper-street-fighter-ii-the-anniversary-edition-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Hyper%20Street%20Fighter%20II_%20The%20Anniversary%20Edition%20%28040202%20USA%29.png",
+    "source": "libretro"
+  },
+  "maximo-vs-army-of-zin-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Maximo%20vs%20Army%20of%20Zin%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-battle-chip-challenge-gba-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Mega%20Man%20Battle%20Chip%20Challenge%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-network-transmission-gc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Mega%20Man%20Network%20Transmission%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-x7-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Mega%20Man%20X7%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-zero-2-gba-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Mega%20Man%20Zero%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "onimusha-blade-warriors-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Onimusha%20-%20Blade%20Warriors%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "onimusha-tactics-gba-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Onimusha%20Tactics%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "p-n-03-gc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/P.N.03%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "pro-cast-sports-fishing-xbox-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Pro%20Cast%20Sports%20Fishing%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-dead-aim-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Resident%20Evil%20-%20Dead%20Aim%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-outbreak-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Resident%20Evil%20-%20Outbreak%20%28USA%29%20%28v1.01%29.png",
+    "source": "libretro"
+  },
+  "capcom-fighting-evolution-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Capcom%20Fighting%20Evolution%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "crimson-tears-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Crimson%20Tears%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "darkstalkers-chronicle-the-chaos-tower-psp-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Darkstalkers%20Chronicle%20-%20The%20Chaos%20Tower%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-anniversary-collection-gc-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Mega%20Man%20Anniversary%20Collection%20%28USA%29%20%28Rev%201%29.png",
+    "source": "libretro"
+  },
+  "mega-man-x-command-mission-gc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Mega%20Man%20X%20-%20Command%20Mission%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-x8-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Mega%20Man%20X8%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-zero-3-gba-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Mega%20Man%20Zero%203%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "onimusha-3-demon-siege-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Onimusha%203%20-%20Demon%20Siege%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-outbreak-file-2-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Resident%20Evil%20-%20Outbreak%20-%20File%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "steel-battalion-line-of-contact-xbox-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Steel%20Battalion%20-%20Line%20of%20Contact%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-anniversary-collection-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Street%20Fighter%20Anniversary%20Collection%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "under-the-skin-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Under%20the%20Skin%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "viewtiful-joe-2-gc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Viewtiful%20Joe%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "way-of-the-samurai-2-ps2-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Way%20of%20the%20Samurai%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "beat-down-fists-of-vengeance-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Beat%20Down%20-%20Fists%20of%20Vengeance%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "capcom-classics-collection-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Capcom%20Classics%20Collection%20%28Japan%29%20%28v2.00%29.png",
+    "source": "libretro"
+  },
+  "capcom-classics-mini-mix-gba-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Capcom%20Classics%20Mini%20Mix%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "darkwatch-ps2-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Darkwatch%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "god-of-war-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/God%20of%20War%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "haunting-ground-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Haunting%20Ground%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "killer7-gc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Killer7%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "legend-of-kay-ps2-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Legend%20of%20Kay%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-maverick-hunter-x-psp-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Mega%20Man%20-%20Maverick%20Hunter%20X%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-zero-4-gba-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Mega%20Man%20Zero%204%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "monster-hunter-freedom-psp-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Monster%20Hunter%20Freedom%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "monster-hunter-g-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Monster%20Hunter%20G%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "red-dead-revolver-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Red%20Dead%20Revolver%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "sengoku-basara-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sengoku%20Basara%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "shadow-of-rome-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Shadow%20of%20Rome%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "vampire-darkstalkers-collection-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Vampire%20-%20Darkstalkers%20Collection%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "viewtiful-joe-double-trouble-ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Viewtiful%20Joe%20-%20Double%20Trouble!%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "viewtiful-joe-red-hot-rumble-gc-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Viewtiful%20Joe%20-%20Red%20Hot%20Rumble%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "without-warning-xbox-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Without%20Warning%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "capcom-classics-collection-reloaded-psp-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Capcom%20Classics%20Collection%20Reloaded%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "capcom-classics-collection-remixed-psp-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Capcom%20Classics%20Collection%20Remixed%20%28Europe%29.png",
+    "source": "libretro"
+  },
+  "capcom-classics-collection-vol-2-ps2-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Capcom%20Classics%20Collection%20Vol.%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "devil-may-cry-3-special-edition-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Devil%20May%20Cry%203%20-%20Special%20Edition%20%28Japan%29%20%28En%2CJa%29.png",
+    "source": "libretro"
+  },
+  "final-fight-streetwise-ps2-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Final%20Fight%20-%20Streetwise%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "god-hand-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/God%20Hand%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-powered-up-psp-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Mega%20Man%20-%20Powered%20Up%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-x-collection-gc-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Mega%20Man%20X%20Collection%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-zx-ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Mega%20Man%20ZX%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "monster-hunter-2-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Monster%20Hunter%202%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "onimusha-dawn-of-dreams-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Onimusha%20-%20Dawn%20of%20Dreams%20%28USA%29%20%28Disc%201%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-deadly-silence-ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Resident%20Evil%20-%20Deadly%20Silence%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "sengoku-basara-2-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sengoku%20Basara%202%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-alpha-3-max-psp-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Street%20Fighter%20Alpha%203%20Max%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "street-fighter-alpha-anthology-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Street%20Fighter%20Alpha%20Anthology%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "fate-tiger-colosseum-psp-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Fate-Tiger%20Colosseum%20%28Japan%29%20%28v1.01%29.png",
+    "source": "libretro"
+  },
+  "god-of-war-ii-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/God%20of%20War%20II%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "kabu-trader-shun-ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Kabu%20Trader%20Shun%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "mega-man-zx-advent-ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Mega%20Man%20ZX%20-%20Advent%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "monster-hunter-freedom-2-psp-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Monster%20Hunter%20Freedom%202%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
+    "source": "libretro"
+  },
+  "motogp-07-ps2-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/MotoGP%2007%20%28USA%29%20%28En%2CEs%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-4-wii-edition-wii-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Resident%20Evil%204_%20Wii%20Edition%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-the-umbrella-chronicles-wii-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Resident%20Evil_%20The%20Umbrella%20Chronicles%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "we-love-golf-wii-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/We%20Love%20Golf!%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "fate-unlimited-codes-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Fate-Unlimited%20Codes%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "harvey-birdman-attorney-at-law-wii-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Harvey%20Birdman_%20Attorney%20at%20Law%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "motogp-08-ps2-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/MotoGP%2008%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "motogp-wii-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/MotoGP%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-archives-resident-evil-wii-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Resident%20Evil%20Archives_%20Resident%20Evil%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-archives-resident-evil-zero-wii-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Resident%20Evil%20Archives_%20Resident%20Evil%20Zero%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "sengoku-basara-x-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sengoku%20Basara%20X%20%28Japan%2C%20Korea%29.png",
+    "source": "libretro"
+  },
+  "tatsunoko-vs-capcom-cross-generation-of-heroes-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Tatsunoko%20vs.%20Capcom%20-%20Cross%20Generation%20of%20Heroes%20%28Japan%29%20%28Rev%201%29.png",
+    "source": "libretro"
+  },
+  "dead-rising-chop-till-you-drop-wii-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Dead%20Rising_%20Chop%20Till%20You%20Drop%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-the-darkside-chronicles-wii-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Resident%20Evil_%20The%20Darkside%20Chronicles%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "rockman-exe-operate-shooting-star-ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Rockman%20EXE%20-%20Operate%20Shooting%20Star%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "spyborgs-wii-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Spyborgs%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "dead-rising-2-ps3-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Dead%20Rising%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "mega-man-10-psn-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mega%20Man%2010%20%28USA%29%20%28WiiWare%29.png",
+    "source": "libretro"
+  },
+  "mega-man-zero-collection-ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Mega%20Man%20Zero%20Collection%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "monster-hunter-portable-3rd-psp-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Monster%20Hunter%20Portable%203rd%20%28Japan%2C%20Korea%29.png",
+    "source": "libretro"
+  },
+  "okamiden-ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Okamiden%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "sengoku-basara-samurai-heroes-ps3-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sengoku%20Basara_%20Samurai%20Heroes%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "super-street-fighter-iv-arcade-edition-arcade-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Super%20Street%20Fighter%20IV%20Arcade%20Edition%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "super-street-fighter-iv-ps3-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Super%20Street%20Fighter%20IV%20%28Europe%29.png",
+    "source": "libretro"
+  },
+  "tatsunoko-vs-capcom-ultimate-all-stars-wii-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Tatsunoko%20vs.%20Capcom_%20Ultimate%20All-Stars%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "gyakuten-kenji-2-ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Gyakuten%20Kenji%202%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-the-mercenaries-3d-3ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Resident%20Evil%20-%20The%20Mercenaries%203D%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "super-street-fighter-iv-3d-edition-3ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Super%20Street%20Fighter%20IV%20-%203D%20Edition%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+    "source": "libretro"
+  },
+  "e-x-troopers-ps3-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/E.X.%20Troopers%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "professor-layton-vs-phoenix-wright-ace-attorney-3ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Professor%20Layton%20vs.%20Phoenix%20Wright%20-%20Ace%20Attorney%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "project-x-zone-3ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Project%20X%20Zone%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "resident-evil-revelations-3ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Resident%20Evil%20-%20Revelations%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "gaist-crusher-3ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Gaist%20Crusher%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "monster-hunter-4-3ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Monster%20Hunter%204%20%28Japan%29.png",
+    "source": "libretro"
+  },
+  "remember-me-ps3-us": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Remember%20Me%20%28Europe%29.png",
+    "source": "libretro"
+  },
+  "project-x-zone-2-3ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Project%20X%20Zone%202%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "monster-hunter-stories-3ds-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Monster%20Hunter%20Stories%20%28USA%29.png",
+    "source": "libretro"
+  },
+  "capcom-taisen-fan-disc-dreamcast-jap": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Capcom%20Taisen%20Fan%20Disc%20%28Japan%29.png",
+    "source": "libretro"
   }
 }

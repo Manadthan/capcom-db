@@ -1,27 +1,57 @@
 -- Tests pgTAP du socle Capcom DB (schéma dédié `capcom`) : tables, seed, droits, RLS et possessions privées.
 begin;
 create extension if not exists pgtap with schema extensions;
-select plan(25);
+select plan(31);
 
 select has_table('capcom', 'objets', 'table capcom.objets');
 select has_table('capcom', 'profils', 'table capcom.profils');
 select has_table('capcom', 'possessions', 'table capcom.possessions');
 select has_table('capcom', 'souhaits', 'table capcom.souhaits');
-select is((select count(*)::int from capcom.objets), 101, '101 jeux Capcom de départ (1984–2025)');
+select is((select count(*)::int from capcom.objets), 665, '665 jeux Capcom au catalogue complet (1984–2026)');
+select is(
+  (select count(*)::int from capcom.objets where categorie = 'arcade'),
+  156,
+  '156 jeux Arcade'
+);
+select is(
+  (select count(*)::int from capcom.objets where categorie = 'nes-snes'),
+  64,
+  '64 jeux NES / SNES'
+);
+select is(
+  (select count(*)::int from capcom.objets where categorie = 'playstation'),
+  212,
+  '212 jeux PlayStation'
+);
+select is(
+  (select count(*)::int from capcom.objets where categorie = 'nintendo'),
+  125,
+  '125 jeux Nintendo'
+);
+select is(
+  (select count(*)::int from capcom.objets where categorie = 'sega'),
+  38,
+  '38 jeux Sega'
+);
+select is(
+  (select count(*)::int from capcom.objets where categorie = 'xbox-pc'),
+  70,
+  '70 jeux Xbox / PC'
+);
 select is(
   (select count(*)::int from capcom.objets where ere = 'street-fighter'),
-  13,
-  '13 jeux Street Fighter'
+  52,
+  '52 jeux Street Fighter'
 );
 select is(
   (select count(*)::int from capcom.objets where ere = 'mega-man'),
-  15,
-  '15 jeux Mega Man'
+  78,
+  '78 jeux Mega Man'
 );
 select is(
   (select count(*)::int from capcom.objets where ere = 'resident-evil'),
-  14,
-  '14 jeux Resident Evil'
+  45,
+  '45 jeux Resident Evil'
 );
 select is(
   (select public from storage.buckets where id = 'capcom-visuels'),
@@ -49,7 +79,7 @@ select throws_ok(
 );
 select lives_ok(
   $$insert into capcom.objets (slug, categorie, ere, marche, titre, editeur, annee, image_path, lien_officiel)
-    values ('pragmata-ps5-jap', 'playstation', 'autre', 'JAP', 'Pragmata', 'Capcom', 2026, 'pragmata-v1', 'https://www.capcom-games.com/pragmata/')$$,
+    values ('capcom-test-proprietaire-ps5-jap', 'playstation', 'autre', 'JAP', 'Jeu Test Capcom', 'Capcom', 2026, 'capcom-test-v1', 'https://www.capcom-games.com/')$$,
   'le propriétaire peut ajouter un jeu avec visuel et lien officiel'
 );
 select throws_ok(
@@ -81,7 +111,7 @@ select lives_ok(
 select is_empty('select * from capcom.souhaits', 'cocher un jeu le retire de la liste de souhaits');
 -- Un second jeu reste en liste de souhaits pour tester l'isolation RLS.
 insert into capcom.souhaits (objet_id)
-  select id from capcom.objets where slug = 'pragmata-ps5-jap';
+  select id from capcom.objets where slug = 'capcom-test-proprietaire-ps5-jap';
 
 -- Un autre compte ne peut ni voir les possessions/souhaits du propriétaire ni modifier le catalogue.
 set local request.jwt.claims = '{"sub": "00000000-0000-0000-0000-0000000000b2", "role": "authenticated"}';
@@ -96,7 +126,7 @@ select throws_ok(
 -- Un visiteur voit le catalogue public mais ne peut pas lire les possessions ni les souhaits.
 set local role anon;
 set local request.jwt.claims = '{"role": "anon"}';
-select is((select count(*)::int from capcom.objets), 102, 'un visiteur lit le catalogue public');
+select is((select count(*)::int from capcom.objets), 666, 'un visiteur lit le catalogue public');
 select throws_ok(
   $$select * from capcom.possessions$$,
   '42501', null, 'un visiteur n''a aucun accès à capcom.possessions'
